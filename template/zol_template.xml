@@ -97,7 +97,7 @@ Home of the project: https://github.com/Cosium/zabbix_zfs-on-linux</description>
                     <master_item/>
                 </item>
                 <item>
-                    <name>ZFS ARC stat &quot;$1&quot;</name>
+                    <name>ZFS ARC Dnode limit</name>
                     <type>7</type>
                     <snmp_community/>
                     <snmp_oid/>
@@ -159,7 +159,7 @@ Home of the project: https://github.com/Cosium/zabbix_zfs-on-linux</description>
                     <master_item/>
                 </item>
                 <item>
-                    <name>ZFS ARC stat &quot;$1&quot;</name>
+                    <name>ZFS ARC Metadata limit</name>
                     <type>7</type>
                     <snmp_community/>
                     <snmp_oid/>
@@ -221,7 +221,7 @@ Home of the project: https://github.com/Cosium/zabbix_zfs-on-linux</description>
                     <master_item/>
                 </item>
                 <item>
-                    <name>ZFS ARC stat &quot;$1&quot;</name>
+                    <name>ZFS ARC Metadata used</name>
                     <type>7</type>
                     <snmp_community/>
                     <snmp_oid/>
@@ -283,7 +283,7 @@ Home of the project: https://github.com/Cosium/zabbix_zfs-on-linux</description>
                     <master_item/>
                 </item>
                 <item>
-                    <name>ZFS ARC stat &quot;$1&quot;</name>
+                    <name>ZFS ARC Bonus size</name>
                     <type>7</type>
                     <snmp_community/>
                     <snmp_oid/>
@@ -469,7 +469,7 @@ Home of the project: https://github.com/Cosium/zabbix_zfs-on-linux</description>
                     <master_item/>
                 </item>
                 <item>
-                    <name>ZFS ARC stat &quot;$1&quot;</name>
+                    <name>ZFS ARC Data size</name>
                     <type>7</type>
                     <snmp_community/>
                     <snmp_oid/>
@@ -531,7 +531,7 @@ Home of the project: https://github.com/Cosium/zabbix_zfs-on-linux</description>
                     <master_item/>
                 </item>
                 <item>
-                    <name>ZFS ARC stat &quot;$1&quot;</name>
+                    <name>ZFS ARC Dbuffer size</name>
                     <type>7</type>
                     <snmp_community/>
                     <snmp_oid/>
@@ -593,7 +593,7 @@ Home of the project: https://github.com/Cosium/zabbix_zfs-on-linux</description>
                     <master_item/>
                 </item>
                 <item>
-                    <name>ZFS ARC stat &quot;$1&quot;</name>
+                    <name>ZFS ARC Dnode size</name>
                     <type>7</type>
                     <snmp_community/>
                     <snmp_oid/>
@@ -655,7 +655,7 @@ Home of the project: https://github.com/Cosium/zabbix_zfs-on-linux</description>
                     <master_item/>
                 </item>
                 <item>
-                    <name>ZFS ARC stat &quot;$1&quot;</name>
+                    <name>ZFS ARC HDR size</name>
                     <type>7</type>
                     <snmp_community/>
                     <snmp_oid/>
@@ -717,7 +717,7 @@ Home of the project: https://github.com/Cosium/zabbix_zfs-on-linux</description>
                     <master_item/>
                 </item>
                 <item>
-                    <name>ZFS ARC stat &quot;$1&quot;</name>
+                    <name>ZFS ARC Hit rate</name>
                     <type>7</type>
                     <snmp_community/>
                     <snmp_oid/>
@@ -784,7 +784,7 @@ Home of the project: https://github.com/Cosium/zabbix_zfs-on-linux</description>
                     <master_item/>
                 </item>
                 <item>
-                    <name>ZFS ARC stat &quot;$1&quot;</name>
+                    <name>ZFS ARC Metadata size</name>
                     <type>7</type>
                     <snmp_community/>
                     <snmp_oid/>
@@ -846,7 +846,7 @@ Home of the project: https://github.com/Cosium/zabbix_zfs-on-linux</description>
                     <master_item/>
                 </item>
                 <item>
-                    <name>ZFS ARC stat &quot;$1&quot;</name>
+                    <name>ZFS ARC MFU hit count</name>
                     <type>7</type>
                     <snmp_community/>
                     <snmp_oid/>
@@ -913,7 +913,7 @@ Home of the project: https://github.com/Cosium/zabbix_zfs-on-linux</description>
                     <master_item/>
                 </item>
                 <item>
-                    <name>ZFS ARC stat &quot;$1&quot;</name>
+                    <name>ZFS ARC MFU size</name>
                     <type>7</type>
                     <snmp_community/>
                     <snmp_oid/>
@@ -975,7 +975,7 @@ Home of the project: https://github.com/Cosium/zabbix_zfs-on-linux</description>
                     <master_item/>
                 </item>
                 <item>
-                    <name>ZFS ARC stat &quot;$1&quot;</name>
+                    <name>ZFS ARC Miss count</name>
                     <type>7</type>
                     <snmp_community/>
                     <snmp_oid/>
@@ -1042,7 +1042,7 @@ Home of the project: https://github.com/Cosium/zabbix_zfs-on-linux</description>
                     <master_item/>
                 </item>
                 <item>
-                    <name>ZFS ARC stat &quot;$1&quot;</name>
+                    <name>ZFS ARC MRU hit count</name>
                     <type>7</type>
                     <snmp_community/>
                     <snmp_oid/>
@@ -1109,7 +1109,7 @@ Home of the project: https://github.com/Cosium/zabbix_zfs-on-linux</description>
                     <master_item/>
                 </item>
                 <item>
-                    <name>ZFS ARC stat &quot;$1&quot;</name>
+                    <name>ZFS ARC MRU size</name>
                     <type>7</type>
                     <snmp_community/>
                     <snmp_oid/>
@@ -1357,7 +1357,7 @@ Home of the project: https://github.com/Cosium/zabbix_zfs-on-linux</description>
                     <master_item/>
                 </item>
                 <item>
-                    <name>ZFS parameter $1</name>
+                    <name>ZFS ARC parameter: Dnode limit</name>
                     <type>7</type>
                     <snmp_community/>
                     <snmp_oid/>
@@ -1419,7 +1419,7 @@ Home of the project: https://github.com/Cosium/zabbix_zfs-on-linux</description>
                     <master_item/>
                 </item>
                 <item>
-                    <name>ZFS parameter $1</name>
+                    <name>ZFS ARC parameter: Metadata limit</name>
                     <type>7</type>
                     <snmp_community/>
                     <snmp_oid/>
@@ -1483,7 +1483,7 @@ Home of the project: https://github.com/Cosium/zabbix_zfs-on-linux</description>
             </items>
             <discovery_rules>
                 <discovery_rule>
-                    <name>Zfs Dataset discovery</name>
+                    <name>ZFS Dataset discovery</name>
                     <type>7</type>
                     <snmp_community/>
                     <snmp_oid/>
@@ -1515,7 +1515,7 @@ Home of the project: https://github.com/Cosium/zabbix_zfs-on-linux</description>
                     <description>Discover ZFS dataset.</description>
                     <item_prototypes>
                         <item_prototype>
-                            <name>Zfs dataset $1 compressratio</name>
+                            <name>ZFS dataset {#FILESETNAME}: Compression ratio</name>
                             <type>7</type>
                             <snmp_community/>
                             <snmp_oid/>
@@ -1583,7 +1583,7 @@ Home of the project: https://github.com/Cosium/zabbix_zfs-on-linux</description>
                             <master_item/>
                         </item_prototype>
                         <item_prototype>
-                            <name>Zfs dataset $1 $2</name>
+                            <name>ZFS dataset {#FILESETNAME}: Available space</name>
                             <type>7</type>
                             <snmp_community/>
                             <snmp_oid/>
@@ -1646,7 +1646,7 @@ Home of the project: https://github.com/Cosium/zabbix_zfs-on-linux</description>
                             <master_item/>
                         </item_prototype>
                         <item_prototype>
-                            <name>Zfs dataset $1 $2</name>
+                            <name>ZFS dataset {#FILESETNAME}: Referenced space</name>
                             <type>7</type>
                             <snmp_community/>
                             <snmp_oid/>
@@ -1709,7 +1709,7 @@ Home of the project: https://github.com/Cosium/zabbix_zfs-on-linux</description>
                             <master_item/>
                         </item_prototype>
                         <item_prototype>
-                            <name>Zfs dataset $1 $2</name>
+                            <name>ZFS dataset {#FILESETNAME}: Space used by children</name>
                             <type>7</type>
                             <snmp_community/>
                             <snmp_oid/>
@@ -1772,7 +1772,7 @@ Home of the project: https://github.com/Cosium/zabbix_zfs-on-linux</description>
                             <master_item/>
                         </item_prototype>
                         <item_prototype>
-                            <name>Zfs dataset $1 $2</name>
+                            <name>ZFS dataset {#FILESETNAME}: Space used by dataset</name>
                             <type>7</type>
                             <snmp_community/>
                             <snmp_oid/>
@@ -1835,7 +1835,7 @@ Home of the project: https://github.com/Cosium/zabbix_zfs-on-linux</description>
                             <master_item/>
                         </item_prototype>
                         <item_prototype>
-                            <name>Zfs dataset $1 $2</name>
+                            <name>ZFS dataset {#FILESETNAME}: Space used by snapshot</name>
                             <type>7</type>
                             <snmp_community/>
                             <snmp_oid/>
@@ -1898,7 +1898,7 @@ Home of the project: https://github.com/Cosium/zabbix_zfs-on-linux</description>
                             <master_item/>
                         </item_prototype>
                         <item_prototype>
-                            <name>Zfs dataset $1 $2</name>
+                            <name>ZFS dataset {#FILESETNAME}: Space used</name>
                             <type>7</type>
                             <snmp_community/>
                             <snmp_oid/>
@@ -2114,7 +2114,7 @@ Home of the project: https://github.com/Cosium/zabbix_zfs-on-linux</description>
                     <verify_host>0</verify_host>
                 </discovery_rule>
                 <discovery_rule>
-                    <name>Zfs Pool discovery</name>
+                    <name>ZFS Pool discovery</name>
                     <type>7</type>
                     <snmp_community/>
                     <snmp_oid/>
@@ -3038,7 +3038,7 @@ This is not a bad thing itself, but it slows down the entire pool and should be 
                     <verify_host>0</verify_host>
                 </discovery_rule>
                 <discovery_rule>
-                    <name>Zfs vdev discovery</name>
+                    <name>ZFS vdev discovery</name>
                     <type>7</type>
                     <snmp_community/>
                     <snmp_oid/>
